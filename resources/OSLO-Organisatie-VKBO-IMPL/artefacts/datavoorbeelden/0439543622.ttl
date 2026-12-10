@@ -1,0 +1,58 @@
+@prefix skos: <http://www.w3.org/2004/02/skos/core#>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix dct: <http://purl.org/dc/terms/>.
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#>.
+@prefix cpov: <http://data.europa.eu/m8g/>.
+@prefix locn: <http://www.w3.org/ns/locn#>.
+
+<https://data.vlaanderen.be/id/onderneming/0439543622> a <http://www.w3.org/ns/org#Organization>, <http://www.w3.org/ns/regorg#RegisteredOrganization>, <http://www.w3.org/ns/org#FormalOrganization>;
+    <http://www.w3.org/ns/regorg#legalName> "Belgische Improvisatie Liga"@nl;
+    skos:prefLabel "Belgische Improvisatie Liga"@nl;
+    skos:altLabel "BIL"@nl;
+    <http://www.w3.org/ns/regorg#registration> _:reg-0439543622.
+_:reg-0439543622 a <http://www.w3.org/ns/adms#Identifier>;
+    skos:notation "0439543622";
+    dct:issued "2003-01-18"^^xsd:date;
+    dct:creator <https://data.vlaanderen.be/id/organisatie/OVO027341>.
+<https://data.vlaanderen.be/id/organisatie/OVO027341> a dct:Agent.
+<https://data.vlaanderen.be/id/onderneming/0439543622> <http://www.w3.org/ns/regorg#orgType> <https://data.vlaanderen.be/id/concept/Rechtspersoonlijkheidtype/v1/2>;
+    <https://data.vlaanderen.be/ns/organisatie#rechtsvorm> <https://data.vlaanderen.be/id/concept/Rechtsvormtype/v1/017>;
+    <https://data.vlaanderen.be/ns/organisatie#rechtstoestand> <https://data.vlaanderen.be/id/concept/Rechtstoestandtype/v1/000>;
+    dct:extent <https://data.vlaanderen.be/id/concept/RSZ-Personeelsklasse/v1/0>.
+<https://data.vlaanderen.be/id/concept/RSZ-Personeelsklasse/v1/0> a xsd:anyType.
+<https://data.vlaanderen.be/id/onderneming/0439543622> dct:isReferencedBy <https://consult.cbso.nbb.be/consult-enterprise/0439543622>.
+<https://consult.cbso.nbb.be/consult-enterprise/0439543622> dct:type <https://data.vlaanderen.be/id/concept/RapportType/v1/Jaarrekening>;
+    <https://data.vlaanderen.be/ns/financiele-rapportering#FinancieelRapport.gaatOver> <https://data.vlaanderen.be/id/onderneming/0439543622>;
+    a <https://data.vlaanderen.be/ns/financiele-rapportering#FinancieelRapport>.
+<https://data.vlaanderen.be/id/onderneming/0439543622> <http://www.w3.org/ns/org#changedBy> _:oprichting-1989-03-26.
+_:oprichting-1989-03-26 a <http://www.w3.org/ns/org#ChangeEvent>, cpov:FoundationEvent;
+    dct:date "1989-03-26"^^xsd:date.
+<https://data.vlaanderen.be/id/onderneming/0439543622> <http://www.w3.org/ns/regorg#orgActivity> <http://vocab.belgif.be/auth/nace2025/74991>.
+<http://vocab.belgif.be/auth/nace2025/74991> a skos:Concept;
+    skos:prefLabel "Activiteiten van managers van artiesten, sportlui en overige bekende personaliteiten".
+<https://data.vlaanderen.be/id/onderneming/0439543622> <http://www.w3.org/ns/regorg#orgActivity> <http://vocab.belgif.be/auth/nace2008/74901>.
+<http://vocab.belgif.be/auth/nace2008/74901> a skos:Concept;
+    skos:prefLabel "Activiteiten van managers van artiesten, sportlui en overige bekende pesonaliteiten".
+<https://data.vlaanderen.be/id/onderneming/0439543622> <http://www.w3.org/ns/regorg#orgActivity> <http://vocab.belgif.be/auth/nace2025/90202>.
+<http://vocab.belgif.be/auth/nace2025/90202> a skos:Concept;
+    skos:prefLabel "Beoefening van uitvoerende kunsten door artistieke ensembles".
+<https://data.vlaanderen.be/id/onderneming/0439543622> <http://www.w3.org/ns/regorg#orgActivity> <http://vocab.belgif.be/auth/nace2008/90012>.
+<http://vocab.belgif.be/auth/nace2008/90012> a skos:Concept;
+    skos:prefLabel "Beoefening van uitvoerende kunsten door artistieke ensembles".
+<https://data.vlaanderen.be/id/onderneming/0439543622> cpov:contactPoint _:cp-contact-0.
+_:cp-contact-0 a <https://schema.org/ContactPoint>.
+_:addr-contact-0 a locn:Address.
+_:cp-contact-0 locn:address _:addr-contact-0.
+_:addr-contact-0 locn:thoroughfare "Timmerwerfstraat 40"@nl;
+    locn:postCode "2000";
+    <https://data.vlaanderen.be/ns/adres#gemeentenaam> "Antwerpen"@nl;
+    <https://data.vlaanderen.be/ns/adres#land> "België"@nl.
+<https://data.vlaanderen.be/id/onderneming/0439543622> <http://www.w3.org/ns/org#hasSite> <https://data.vlaanderen.be/id/vestiging/2165926163>.
+<https://data.vlaanderen.be/id/vestiging/2165926163> a <http://www.w3.org/ns/org#Site>;
+    skos:prefLabel "Belgische Improvisatie Liga, Vlaamse Gemeenschap"@nl;
+    <http://www.w3.org/ns/regorg#orgStatus> <https://data.vlaanderen.be/id/concept/OrganisatieStatus/v1/AC>;
+    locn:address _:df_9_126445.
+_:df_9_126445 a locn:Address;
+    locn:thoroughfare "Timmerwerfstraat 40"@nl;
+    locn:postCode "2000";
+    <https://data.vlaanderen.be/ns/adres#gemeentenaam> "Antwerpen"@nl.

@@ -1,0 +1,30 @@
+@prefix skos: <http://www.w3.org/2004/02/skos/core#>.
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix dct: <http://purl.org/dc/terms/>.
+@prefix cpov: <http://data.europa.eu/m8g/>.
+@prefix locn: <http://www.w3.org/ns/locn#>.
+
+<https://data.vlaanderen.be/id/vestiging/2165926163> skos:prefLabel "Belgische Improvisatie Liga, Vlaamse Gemeenschap"@nl;
+    <http://www.w3.org/ns/regorg#registration> _:reg-2165926163.
+_:reg-2165926163 a <http://www.w3.org/ns/adms#Identifier>;
+    skos:notation "2165926163";
+    dct:creator <https://data.vlaanderen.be/id/organisatie/OVO027341>.
+<https://data.vlaanderen.be/id/organisatie/OVO027341> a dct:Agent.
+<https://data.vlaanderen.be/id/vestiging/2165926163> <http://www.w3.org/ns/org#changedBy> _:oprichting-2007-10-26.
+_:oprichting-2007-10-26 a <http://www.w3.org/ns/org#ChangeEvent>, cpov:FoundationEvent;
+    dct:date "2007-10-26"^^<http://www.w3.org/2001/XMLSchema#date>.
+<https://data.vlaanderen.be/id/vestiging/2165926163> <http://www.w3.org/ns/regorg#orgActivity> <http://vocab.belgif.be/auth/nace2025/90202>.
+<http://vocab.belgif.be/auth/nace2025/90202> a skos:Concept;
+    skos:prefLabel "90202".
+<https://data.vlaanderen.be/id/vestiging/2165926163> <http://www.w3.org/ns/regorg#orgActivity> <http://vocab.belgif.be/auth/nace2008/90012>.
+<http://vocab.belgif.be/auth/nace2008/90012> a skos:Concept;
+    skos:prefLabel "90012".
+<https://data.vlaanderen.be/id/vestiging/2165926163> cpov:contactPoint _:cp-contact-0.
+_:cp-contact-0 a <https://schema.org/ContactPoint>.
+_:addr-contact-0 a locn:Address.
+_:cp-contact-0 locn:address _:addr-contact-0.
+_:addr-contact-0 locn:thoroughfare "Timmerwerfstraat 40"@nl;
+    locn:postCode "2000";
+    <https://data.vlaanderen.be/ns/adres#gemeentenaam> "Antwerpen"@nl;
+    <https://data.vlaanderen.be/ns/adres#land> "België"@nl.
+<https://data.vlaanderen.be/id/vestiging/2165926163> <http://www.w3.org/ns/org#siteOf> <https://data.vlaanderen.be/id/onderneming/0439543622>.
