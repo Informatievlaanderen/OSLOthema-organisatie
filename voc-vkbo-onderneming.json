@@ -61,6 +61,10 @@
     }
   ],
   "dataExamples": [
+    {
+      "name": "Datavoorbeelden",
+      "resourceReference": "https://github.com/Informatievlaanderen/OSLOthema-organisatie/tree/master/resources/OSLO-Organisatie-VKBO-IMPL/artefacts/datavoorbeelden"
+    }
   ],
   "dateOfRegistration": "2026-04-21",
   "dateOfAcknowledgementByWorkingGroup": "n.v.t.",
